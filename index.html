@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linkpay – Accept UPI Payments with Dynamic QR Links and Zero Fees</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-block">
+        <img src="assets/logo.png" alt="Linkpay" class="logo-img" width="160" height="40" />
+        <span class="logo-tagline">Pay . Collect . Grow</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="partner-with-us.html">Partner With Us</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="create-account.html" class="btn btn-primary">Create Account</a>
+      </div>
+      <button type="button" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" aria-hidden="true">
+      <ul class="nav-mobile-list">
+        <li><a href="partner-with-us.html">Partner With Us</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="login.html" class="btn btn-ghost">Log in</a>
+        <li><a href="create-account.html" class="btn btn-primary">Create Account</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <span class="hero-zero">0%</span>
+          <h1 class="hero-title">
+            <span class="hero-title-line">Commission</span>
+            <span class="hero-title-line hero-title-accent">on UPI payments</span>
+          </h1>
+          <p class="hero-subtitle">
+            Keep 100% of what you earn – only a flat fee applies. Create and share payment links or pages instantly, without any code.
+          </p>
+          <a href="create-account.html" class="btn btn-primary btn-lg hero-cta">
+            Get Started <span class="btn-arrow">→</span>
+          </a>
+        </div>
+        <div class="hero-right">
+          <div class="hero-shapes"></div>
+          <span class="hero-plane" aria-hidden="true">✈</span>
+          <div class="hero-figure">
+            <div class="hero-figure-inner">Linkpay</div>
+          </div>
+          <div class="hero-float hero-float-users">
+            <span class="hero-float-avatars">●●●</span>
+            <span>120K+ Active users</span>
+          </div>
+          <div class="hero-float hero-float-payment">
+            <span>Payment Received</span>
+            <span class="hero-float-amount">₹35,890.00</span>
+            <span class="hero-float-date">25th Apr, 2025</span>
+          </div>
+          <a href="#" class="hero-whatsapp" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-payment-options" id="payment-options">
+      <div class="container">
+        <h2 class="section-title">Choose How You Want to Accept Payments</h2>
+      </div>
+
+      <!-- Payment Link – pink card with phones (scroll reveal) -->
+      <div class="feature-scroll-section feature-payment-link" data-scroll-section>
+        <div class="feature-scroll-inner feature-scroll-inner-lg">
+          <div class="feature-pink-card">
+            <div class="feature-phones">
+              <div class="feature-phone feature-phone-dark">
+                <div class="feature-phone-header">Linkpay Trusted Business</div>
+                <div class="feature-phone-body">Price Summary · ₹ 8,700</div>
+                <div class="feature-phone-label">Scan to Pay</div>
+                <div class="feature-phone-qr">QR Code</div>
+                <div class="feature-phone-ups">Scan using any UPI app</div>
+                <div class="feature-phone-footer">Powered by Linkpay</div>
+                <span class="feature-popup">Payment link generated</span>
+              </div>
+              <div class="feature-phone feature-phone-light">
+                <div class="feature-phone-header light">₹ 1,500</div>
+                <div class="feature-phone-paid">PAID</div>
+                <div class="feature-phone-success">Payment Successful</div>
+                <div class="feature-phone-success-sub">This payment has been completed successfully.</div>
+                <div class="feature-phone-footer">Linkpay</div>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <h3 class="feature-heading">Payment Link</h3>
+              <p class="feature-desc">Generate a one-time payment link in seconds and share via SMS, email, or chat—no website or integration needed.</p>
+              <ul class="feature-desc-list">
+                <li>Create link in one click</li>
+                <li>Share via WhatsApp, SMS or email</li>
+                <li>Get paid via any UPI app</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Payment Page – blue/green layers, two phones -->
+      <div class="feature-scroll-section feature-payment-page" data-scroll-section>
+        <div class="feature-page-bg feature-page-blue"></div>
+        <div class="feature-page-bg feature-page-green"></div>
+        <div class="feature-scroll-inner container feature-scroll-inner-lg">
+          <div class="feature-page-content">
+            <div class="feature-page-phones">
+              <div class="feature-phone feature-phone-white">
+                <div class="feature-phone-title">Masterclass Sessions With Apoorva</div>
+                <div class="feature-phone-list-label">What will you learn?</div>
+                <ul class="feature-phone-list-items">
+                  <li>9-hours session spread over 4 days</li>
+                  <li>Mandala workshop with practice sheets</li>
+                  <li>Basic patterns and brush strokes</li>
+                </ul>
+                <div class="feature-phone-contact">Contact Us · +91-8869099987</div>
+              </div>
+              <div class="feature-phone feature-phone-green">
+                <div class="feature-phone-title">Payment Details</div>
+                <div class="feature-phone-amount">₹ 1,400</div>
+                <div class="feature-phone-field">Enter Name *</div>
+                <div class="feature-phone-field">Phone No. *</div>
+                <div class="feature-phone-btn">Pay ₹ 1,400</div>
+                <div class="feature-phone-ups">GPay · BHIM · PhonePe</div>
+                <span class="feature-popup green">Payment link generated</span>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <h3 class="feature-heading">Payment Page</h3>
+              <p class="feature-desc">Launch a secure, hosted payment page in minutes. Add your details, and start collecting—no developer help required.</p>
+              <ul class="feature-desc-list">
+                <li>Customise with your branding</li>
+                <li>Add product or event details</li>
+                <li>Share one link to collect payments</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wizard – pink/blue layers, laptop + phones -->
+      <div class="feature-scroll-section feature-wizard" data-scroll-section>
+        <div class="feature-wizard-bg feature-wizard-pink"></div>
+        <div class="feature-wizard-bg feature-wizard-blue"></div>
+        <div class="feature-scroll-inner container feature-scroll-inner-lg">
+          <div class="feature-wizard-content">
+            <div class="feature-wizard-devices">
+              <div class="feature-laptop">
+                <div class="feature-laptop-screen">
+                  <span class="feature-laptop-logo">Linkpay</span>
+                  <span class="feature-tagline">Pay . Collect . Grow</span>
+                  <code class="feature-laptop-code">addWidget('linkpay.js')</code>
+                </div>
+              </div>
+              <div class="feature-phone feature-phone-product">
+                <div class="feature-phone-product-name">Modern Myem</div>
+                <div class="feature-phone-product-desc">Lavender Shoulder Bag</div>
+                <div class="feature-phone-product-price">₹ 6,525</div>
+                <div class="feature-phone-btn">Pay Now</div>
+              </div>
+              <div class="feature-phone feature-phone-scan">
+                <div class="feature-phone-header">Linkpay Trusted Business</div>
+                <div class="feature-phone-body">Price Summary · ₹ 8,700</div>
+                <div class="feature-phone-label">Scan to Pay</div>
+                <div class="feature-phone-qr">QR Code</div>
+                <span class="feature-popup">Payment link generated</span>
+              </div>
+            </div>
+            <div class="feature-copy">
+              <h3 class="feature-heading">Wizard</h3>
+              <p class="feature-desc">Embed a seamless checkout experience directly into your site or app.</p>
+              <ul class="feature-desc-list">
+                <li>One line of code to integrate</li>
+                <li>Checkout stays on your site</li>
+                <li>Works on web and mobile</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick links to all four options -->
+      <div class="container feature-cards-wrap">
+        <div class="cards-grid cards-grid-4">
+          <article class="card card-hover">
+            <div class="card-icon">Payment Link</div>
+            <h3 class="card-title">Payment Link</h3>
+            <p class="card-text">Generate a one-time payment link in seconds and share via SMS, email, or chat—no website or integration needed.</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-icon">Wizard</div>
+            <h3 class="card-title">Wizard</h3>
+            <p class="card-text">Embed a seamless checkout experience directly into your site or app.</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-icon">Payment Page</div>
+            <h3 class="card-title">Payment Page</h3>
+            <p class="card-text">Launch a secure, hosted payment page in minutes. Add your details, and start collecting—no developer help required.</p>
+          </article>
+          <article class="card card-hover">
+            <div class="card-icon">Payment Page+</div>
+            <h3 class="card-title">Payment Page+</h3>
+            <p class="card-text">Host your payment page on your own custom domain and fully apply your brand's look and feel for a seamless, on-brand checkout experience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-how" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">How it <span class="text-green">Works?</span></h2>
+        <div class="steps">
+          <article class="step-card card-hover">
+            <div class="step-illus">
+              <span class="step-tag">Verified ✓</span>
+              <div class="step-illus-inner">Nature of Business · Retail · Technology · Healthcare · Finance</div>
+            </div>
+            <h3 class="step-title">Sign Up & KYC</h3>
+            <p class="step-text">Create your Linkpay account and verify your business details—done in under a minute.</p>
+          </article>
+          <article class="step-card card-hover">
+            <div class="step-illus">
+              <span class="step-tag">Link Generated ✓</span>
+              <div class="step-illus-inner">
+              <span class="step-qr">QR Code</span>
+              <span>Amount — ₹ 4500</span>
+              <span>Date — 01/05/2025</span>
+              <span>Time — 23:10</span>
+              <span class="step-actions">Share · Copy</span>
+            </div>
+            </div>
+            <h3 class="step-title">Generate Payment Link</h3>
+            <p class="step-text">Instantly create a link or page—no code, no integration needed.</p>
+          </article>
+          <article class="step-card card-hover">
+            <div class="step-illus">
+              <span class="step-tag">Money Received ✓</span>
+              <div class="step-illus-inner">Linkpay · PAID · ₹ 4500 · Payment Successful!</div>
+            </div>
+            <h3 class="step-title">Share & Collect</h3>
+            <p class="step-text">Send your link via WhatsApp, email, or embed it—and get paid via UPI with real-time alerts and instant settlements.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-why-dark" id="why-smes">
+      <div class="container">
+        <h2 class="section-title section-title-light">Why do SMEs love Linkpay?</h2>
+        <p class="section-subtitle section-subtitle-light">Designed around the needs of freelancers, merchants, and small businesses.</p>
+        <div class="cards-grid cards-grid-3">
+          <article class="card card-hover benefit-card">
+            <h3 class="card-title">Flat Fee on Transactions</h3>
+            <p class="card-text">Keep 100% of what you collect—a flat fee applies only when a payment is received.</p>
+          </article>
+          <article class="card card-hover benefit-card">
+            <h3 class="card-title">Instant Settlement</h3>
+            <p class="card-text">Funds settle in your bank instantly—no delays, no hassle.</p>
+          </article>
+          <article class="card card-hover benefit-card">
+            <h3 class="card-title">No Website Required</h3>
+            <p class="card-text">Collect payments via links or pages. Set up in seconds—even without a website.</p>
+          </article>
+          <article class="card card-hover benefit-card">
+            <h3 class="card-title">Affordable, Transparent & Hassle-Free</h3>
+            <p class="card-text">No hidden fees, no long contracts—just simple, honest pricing.</p>
+          </article>
+          <article class="card card-hover benefit-card">
+            <h3 class="card-title">Real-Time Payment Tracking</h3>
+            <p class="card-text">Track every rupee received with powerful analytics and dashboards.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-trust" id="trust">
+      <div class="container trust-grid">
+        <div class="trust-left">
+          <h2 class="section-title trust-title">Built on <span class="text-green">Trust</span></h2>
+          <p class="trust-statement">Trusted by <strong>1,200+ Businesses</strong> Across India</p>
+          <p class="trust-sub">From solo freelancers to growing businesses, thousands of merchants rely on Linkpay for transparent, hassle-free UPI collections.</p>
+          <a href="create-account.html" class="btn btn-primary">Get Started ↗</a>
+        </div>
+        <div class="testimonials">
+          <blockquote class="testimonial card card-hover">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">Linkpay's zero-commission model and instant settlements have been a game changer for my design studio.</p>
+            <footer class="testimonial-author">Neha Kulkarni</footer>
+            <cite>Freelance UI/UX Designer</cite>
+          </blockquote>
+          <blockquote class="testimonial card card-hover">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">Setting up a branded payment page took me under two minutes. My customers love the seamless checkout.</p>
+            <footer class="testimonial-author">Rahul Sharma</footer>
+            <cite>Owner, Urban Bakes</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="coming-soon">
+      <div class="container">
+        <h2 class="section-title">More <span class="text-green">Features</span> On the Way</h2>
+        <p class="section-subtitle">While you start collecting with links and pages today, watch for these coming soon</p>
+        <div class="cards-grid cards-grid-3">
+          <article class="card card-hover card-coming">
+            <div class="card-coming-img card-coming-img-green"><span>Linkpay</span><span class="card-coming-phone">Pay Now</span></div>
+            <h3 class="card-title">Payment Button</h3>
+            <p class="card-text">Add a customizable payment button to any website, redirecting customers to your branded Linkpay Payment Link+ flow</p>
+          </article>
+          <article class="card card-hover card-coming">
+            <div class="card-coming-img card-coming-img-yellow"><span>Linkpay</span><span class="card-coming-phone">Payment Reminder</span></div>
+            <h3 class="card-title">Payment Collection Reminder</h3>
+            <p class="card-text">Schedule automated reminders for installment-based payments—advance, milestone, and final</p>
+          </article>
+          <article class="card card-hover card-coming">
+            <div class="card-coming-img card-coming-img-purple"><span>Product catalogue</span></div>
+            <h3 class="card-title">Product Page</h3>
+            <p class="card-text">Create your personalized product catalogue page for your business—no tech skills required.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section" id="cta">
+      <div class="cta-bg-pattern" aria-hidden="true"></div>
+      <div class="cta-plane-edge" aria-hidden="true">
+        <svg class="cta-paper-plane" viewBox="0 0 100 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Paper plane: body and two wings in folded-paper greens -->
+          <path d="M0 30 L70 5 L70 25 L40 30 L70 35 L70 55 Z" fill="#a3e635"/>
+          <path d="M40 30 L70 25 L70 35 Z" fill="#84cc16"/>
+          <path d="M70 5 L70 25 L95 15 Z" fill="#65a30d"/>
+          <path d="M70 35 L70 55 L95 45 Z" fill="#65a30d"/>
+        </svg>
+      </div>
+      <div class="container cta-inner">
+        <a href="index.html" class="cta-logo"><img src="assets/logo.png" alt="Linkpay" class="cta-logo-img" width="200" height="50" /></a>
+        <h2 class="section-title cta-title">Ready to ditch per-transaction commissions?</h2>
+        <p class="cta-text">Generate your first payment link. Keep every rupee you earn; only a flat fee applies.</p>
+        <a href="create-account.html" class="btn btn-cta btn-lg">Get Started ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-block">
+          <img src="assets/logo.png" alt="Linkpay" class="logo-img" width="160" height="40" />
+          <span class="logo-tagline">Pay . Collect . Grow</span>
+        </a>
+        <p class="footer-about">At Linkpay, we believe every rupee you earn belongs in your pocket. Born from the frustration of hidden commissions and complex integrations, our goal is to make UPI collection — and keeping 100% of your payments — simple, transparent, and lightning-fast.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" class="footer-social-icon">f</a>
+          <a href="#" aria-label="Twitter" class="footer-social-icon">𝕏</a>
+          <a href="#" aria-label="LinkedIn" class="footer-social-icon">in</a>
+          <a href="#" aria-label="Instagram" class="footer-social-icon">📷</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="#">Help Center</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <address>
+          1585/1, 3rd Floor, 20th Main Rd, Agara Village, 1st Sector<br />
+          HSR Layout, Bengaluru, Karnataka 560102
+        </address>
+        <p>Email: <a href="mailto:support@linkpay.io">support@linkpay.io</a></p>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Subscribe To Newsletter</h4>
+        <form class="newsletter-form" action="#" method="post" aria-label="Newsletter signup">
+          <input type="email" placeholder="Enter your email" required aria-label="Email" />
+          <button type="submit" class="btn btn-primary">Subscribe Now →</button>
+        </form>
+        <a href="#" class="footer-google-play">GET IT ON Google Play</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-disclaimer">Linkpay is a payment collection platform designed to empower small businesses. While we enable seamless UPI payment experiences, we are not a bank and do not hold a banking license. All payment processing and financial transactions are facilitated in compliance with the regulatory frameworks of our partner institutions. Your financial safety is paramount, and all transactions via Linkpay are protected by the systems of our licensed partners.</p>
+        <p class="footer-disclaimer-small">Disclaimer: You may see logos of various brands and platforms on this website to represent where payments may have originated. These logos are owned by their respective entities. Their appearance does not imply endorsement by or affiliation with Linkpay.</p>
+        <nav class="footer-legal">
+          <a href="#">Terms and Conditions</a><span class="footer-legal-sep">|</span><a href="#">Privacy Policy</a>
+        </nav>
+        <p class="footer-copy">© 2026 Linkpay | Typof Technologies Private Limited</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

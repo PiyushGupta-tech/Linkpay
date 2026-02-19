@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Account – Linkpay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/auth.css" />
+</head>
+<body class="page-auth">
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo-block">
+        <img src="assets/logo.png" alt="Linkpay" class="logo-img" width="160" height="40" />
+        <span class="logo-tagline">Pay . Collect . Grow</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="partner-with-us.html">Partner With Us</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="btn btn-ghost">Log in</a>
+        <a href="create-account.html" class="btn btn-primary">Create Account</a>
+      </div>
+      <button type="button" class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" aria-hidden="true">
+      <ul class="nav-mobile-list">
+        <li><a href="partner-with-us.html">Partner With Us</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="login.html" class="btn btn-ghost">Log in</a>
+        <li><a href="create-account.html" class="btn btn-primary">Create Account</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <section class="auth-section">
+      <div class="container">
+        <div class="auth-card">
+          <h1 class="auth-title">Create Account</h1>
+          <p class="auth-subtitle">Sign up to start collecting payments with Linkpay.</p>
+          <form class="auth-form" action="#" method="post" id="signup-form">
+            <label class="auth-label" for="signup-name">Full name</label>
+            <input type="text" id="signup-name" name="name" class="auth-input" placeholder="Your name" required autocomplete="name" />
+            <label class="auth-label" for="signup-email">Email</label>
+            <input type="email" id="signup-email" name="email" class="auth-input" placeholder="you@example.com" required autocomplete="email" />
+            <label class="auth-label" for="signup-password">Password</label>
+            <input type="password" id="signup-password" name="password" class="auth-input" placeholder="••••••••" required autocomplete="new-password" minlength="8" />
+            <button type="submit" class="btn btn-primary btn-lg auth-submit">Create Account</button>
+          </form>
+          <p class="auth-footer-text">
+            Already have an account? <a href="login.html" class="auth-link">Log in</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-block">
+          <img src="assets/logo.png" alt="Linkpay" class="logo-img" width="160" height="40" />
+          <span class="logo-tagline">Pay . Collect . Grow</span>
+        </a>
+        <p class="footer-about">At Linkpay, we believe every rupee you earn belongs in your pocket. Born from the frustration of hidden commissions and complex integrations, our goal is to make UPI collection — and keeping 100% of your payments — simple, transparent, and lightning-fast.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" class="footer-social-icon">f</a>
+          <a href="#" aria-label="Twitter" class="footer-social-icon">𝕏</a>
+          <a href="#" aria-label="LinkedIn" class="footer-social-icon">in</a>
+          <a href="#" aria-label="Instagram" class="footer-social-icon">📷</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="#">Career</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
+          <li><a href="#">Help Center</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <address>
+          1585/1, 3rd Floor, 20th Main Rd, Agara Village, 1st Sector<br />
+          HSR Layout, Bengaluru, Karnataka 560102
+        </address>
+        <p>Email: <a href="mailto:support@linkpay.io">support@linkpay.io</a></p>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Subscribe To Newsletter</h4>
+        <form class="newsletter-form" action="#" method="post" aria-label="Newsletter signup">
+          <input type="email" placeholder="Enter your email" required aria-label="Email" />
+          <button type="submit" class="btn btn-primary">Subscribe Now →</button>
+        </form>
+        <a href="#" class="footer-google-play">GET IT ON Google Play</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="footer-disclaimer">Linkpay is a payment collection platform designed to empower small businesses. While we enable seamless UPI payment experiences, we are not a bank and do not hold a banking license. All payment processing and financial transactions are facilitated in compliance with the regulatory frameworks of our partner institutions. Your financial safety is paramount, and all transactions via Linkpay are protected by the systems of our licensed partners.</p>
+        <nav class="footer-legal">
+          <a href="#">Terms and Conditions</a><span class="footer-legal-sep">|</span><a href="#">Privacy Policy</a>
+        </nav>
+        <p class="footer-copy">© 2026 Linkpay | Typof Technologies Private Limited</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
