@@ -136,19 +136,18 @@ body {
 
 .logo-img {
   display: block;
-  height: 4.4rem;
+  height: 4.5rem;
   width: auto;
-  min-width: 235px;
-  max-width: 320px;
+  min-width: 240px;
+  max-width: 340px;
   object-fit: contain;
   object-position: left center;
   vertical-align: middle;
   transition: opacity var(--duration-fast);
-  mix-blend-mode: darken;
 }
 
 .logo-block:hover .logo-img {
-  opacity: 0.88;
+  opacity: 0.92;
 }
 
 .logo {
@@ -1553,12 +1552,12 @@ body {
 
 .cta-logo-img {
   display: block;
-  height: 2.5rem;
+  height: 2.75rem;
   width: auto;
-  max-width: 200px;
+  max-width: 220px;
   object-fit: contain;
   object-position: left center;
-  filter: brightness(1.1) contrast(1.05);
+  filter: brightness(1.08) contrast(1.02);
 }
 
 .cta-title {
@@ -1618,13 +1617,17 @@ body {
 }
 
 .footer-logo-block .logo-img {
-  height: 2.75rem;
+  height: 3rem;
   width: auto;
-  max-width: 200px;
+  max-width: 220px;
   object-fit: contain;
   object-position: left center;
   display: block;
-  mix-blend-mode: darken;
+  transition: opacity var(--duration-fast);
+}
+
+.footer-logo-block:hover .logo-img {
+  opacity: 0.92;
 }
 
 .footer-logo-block .logo {

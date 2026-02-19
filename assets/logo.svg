@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 70" fill="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="logo-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84cc16"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield -->
+  <path d="M28 8 L28 26 Q28 40 42 46 Q56 52 70 46 Q84 40 84 26 L84 8 Q56 0 28 8 Z" fill="url(#logo-green)"/>
+  <!-- Fingerprint / circuit lines inside shield -->
+  <path d="M38 14 Q46 12 54 14 Q60 18 58 24 Q56 30 50 32 Q44 34 40 28 Z" stroke="url(#logo-green)" stroke-width="1.5" fill="none" opacity="0.9"/>
+  <path d="M42 20 Q50 18 56 20" stroke="url(#logo-green)" stroke-width="1" fill="none" opacity="0.8"/>
+  <path d="M44 26 Q52 24 58 26" stroke="url(#logo-green)" stroke-width="1" fill="none" opacity="0.8"/>
+  <path d="M40 32 Q50 28 58 32" stroke="url(#logo-green)" stroke-width="1" fill="none" opacity="0.7"/>
+  <!-- Swoosh -->
+  <path d="M18 42 Q38 34 58 38 Q78 42 98 36 Q118 30 132 38" stroke="url(#logo-green)" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="136" cy="38" r="4" fill="url(#logo-green)"/>
+  <!-- LINK in green -->
+  <text x="0" y="66" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="22" letter-spacing="0.08em" fill="url(#logo-green)">LINK</text>
+  <!-- PAY in black (positioned after LINK) -->
+  <text x="88" y="66" font-family="Inter, system-ui, sans-serif" font-weight="800" font-size="22" letter-spacing="0.08em" fill="#0f172a">PAY</text>
+</svg>

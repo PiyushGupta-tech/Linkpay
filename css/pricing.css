@@ -81,12 +81,12 @@
 
 .pricing-cta-logo .cta-logo-img {
   display: block;
-  height: 2.5rem;
+  height: 2.75rem;
   width: auto;
-  max-width: 200px;
+  max-width: 220px;
   object-fit: contain;
   object-position: left center;
-  filter: brightness(1.1) contrast(1.05);
+  filter: brightness(1.08) contrast(1.02);
 }
 
 .pricing-cta-title {
